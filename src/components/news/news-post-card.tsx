@@ -217,6 +217,13 @@ export function NewsPostCard({ post, onViewDetails }: NewsPostCardProps) {
             </div>
           </div>
           
+          {/* Content excerpt */}
+          {post.content && (
+            <p className="text-sm text-muted-foreground mt-1 mb-4 line-clamp-2">
+              {post.content}
+            </p>
+          )}
+          
           {/* Source and score */}
           <div className="flex items-center justify-between mb-2">
             <div className="flex items-center gap-2">

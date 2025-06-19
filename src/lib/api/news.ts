@@ -21,6 +21,7 @@ export interface NewsItem {
   status: "published" | "draft" | "archived";
   source: NewsSource;
   audio?: boolean;
+  content?: string;
 }
 
 export interface NewsPaginationResponse {

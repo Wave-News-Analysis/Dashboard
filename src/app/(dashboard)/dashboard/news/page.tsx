@@ -492,6 +492,19 @@ export default function NewsPage() {
                   
                   <div className="h-px bg-gradient-to-r from-transparent via-border/50 to-transparent my-5"></div>
                   
+                  {/* Content Section */}
+                  {selectedPost.content && (
+                    <>
+                      <h3 className="text-sm font-semibold mb-3 flex items-center gap-2">
+                        <InfoIcon className="h-4 w-4 text-primary" />
+                        <span>Content</span>
+                      </h3>
+                      <div className="bg-muted/30 p-4 rounded-lg border border-border/40 mb-5">
+                        <p className="text-sm whitespace-pre-line">{selectedPost.content}</p>
+                      </div>
+                    </>
+                  )}
+                  
                   <h3 className="text-sm font-semibold mb-3 flex items-center gap-2">
                     <GlobeIcon className="h-4 w-4 text-primary" />
                     <span>Source Information</span>
